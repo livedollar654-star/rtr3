@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rotaract Club - ADYPU</title>
+    
+    <!-- Link to the new external stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Other external links -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.3/dist/css/splide.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- TOP BAR -->
+    <div class="topbar" role="banner">
+        <div class="wrap inner">
+            <div class="brand">
+                <a href="index.html">
+                    <img src="https://i.postimg.cc/J0rFxCs5/Screenshot-2025-08-10-at-2-58-09-PM-removebg-preview.png" alt="Rotaract Club Logo">
+                </a>
+            </div>
+
+            <nav class="nav" role="navigation" aria-label="Main navigation">
+                <a href="#about">About</a>
+                <a href="#events">Events</a>
+                <a href="#bod">Board</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#blogs">Articles</a>
+            </nav>
+
+            <button class="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <a class="login-pill" href="login.html" aria-label="Login">Login</a>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <header class="hero" role="img" aria-label="Hero">
+        <div class="bg hero-bg"></div>
+        <div class="content">
+            <h2>Rotaract District 3131</h2>
+            <div class="sub">Adapt • Unite • Resilience • Aspire — empowering youth to lead with service above self.</div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ABOUT -->
+        <section id="about" class="block">
+            <div class="wrap">
+                <div class="about-wrap">
+                    <div>
+                        <div class="about-card">
+                            <h3 class="about-title">About Rotaract ADYPU</h3>
+                            <p>Rotaract is a global community of young leaders delivering community service, building professional skills and creating lifelong connections.</p>
+                            <p>We organize workshops, drives, fundraisers and awareness campaigns — focusing on education, health and environment.</p>
+                            <a class="btn-cta" href="register.html">Join Us</a>
+                        </div>
+                    </div>
+
+                    <aside class="aside-event">
+                        <div class="event-highlight pulse">
+                            <strong>Next big event</strong>
+                            <div class="event-title">Tree Plantation — 28 July 2025</div>
+                            <div class="event-venue">Venue: ADYPU Campus</div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- EVENTS -->
+        <section id="events" class="block">
+            <div class="wrap">
+                <h2 class="center">Upcoming Events</h2>
+
+                <div class="events-grid events-grid-spacing">
+                    <div id="events-splide" class="splide splide--events" aria-label="Event slider">
+                        <div class="splide__track">
+                            <ul class="splide__list">
+                                <li class="splide__slide">
+                                    <article class="card">
+                                        <img src="https://i.postimg.cc/Z55P7cY4/planting-9001234-1280-1024x574.webp" alt="Tree Plantation Drive">
+                                        <div class="meta">
+                                            <h3>Tree Plantation Drive</h3>
+                                            <p class="muted">28 July 2025 • ADYPU Grounds</p>
+                                        </div>
+                                    </article>
+                                </li>
+
+                                <li class="splide__slide">
+                                    <article class="card">
+                                        <img src="https://i.postimg.cc/SRLL51zN/Whats-App-Image-2023-10-31-at-1-44-21-PM.avif" alt="Blood Donation Camp">
+                                        <div class="meta">
+                                            <h3>Blood Donation Camp</h3>
+                                            <p class="muted">05 Aug 2025 • College Auditorium</p>
+                                        </div>
+                                    </article>
+                                </li>
+
+                                <li class="splide__slide">
+                                    <article class="card">
+                                        <img src="https://i.postimg.cc/RCtgKXhY/images.jpg" alt="Youth Leadership Workshop">
+                                        <div class="meta">
+                                            <h3>Youth Leadership Workshop</h3>
+                                            <p class="muted">15 Aug 2025 • Conference Hall</p>
+                                        </div>
+                                    </article>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BOARD -->
+        <section id="bod" class="block">
+            <div class="wrap">
+                <h2 class="center">Board of Directors</h2>
+                <!-- This is the container that creates the grid/columns -->
+                <div class="board-grid">
+                    <!-- Each .member div is now a direct child, allowing them to form columns -->
+                    <div class="member">
+                        <img src="https://i.postimg.cc/SKVtgNM1/PHOTO-2025-08-10-10-34-28.jpg" alt="Yash Somani">
+                        <h3>Rtr. Yash Somani</h3>
+                        <p>President</p>
+                    </div>
+                    <div class="member">
+                        <img src="https://i.postimg.cc/MG43C391/Varad-Khopkar-Portrait-removebg-preview.png" alt="Varad Khopkar">
+                        <h3>Rtr. Varad Khopkar</h3>
+                        <p>Secretary</p>
+                    </div>
+                    <div class="member">
+                        <img src="https://i.postimg.cc/26hGPkbf/IMG-20250809-190444.jpg" alt="Kalpesh Patil">
+                        <h3>Rtr. Kalpesh Patil</h3>
+                        <p>Treasurer</p>
+                    </div>
+                    <div class="member">
+                        <img src="https://i.postimg.cc/pr7dzHCp/IMG-20250311-WA0055-01.jpg" alt="Khushi Gupta">
+                        <h3>Rtr. Khushi Gupta</h3>
+                        <p>Membership chair</p>
+                    </div>
+                    <div class="member">
+                        <img src="https://i.postimg.cc/59G9Pf5t/IMG-20250809-234818-removebg-preview.png" alt="Anjali kukka">
+                        <h3>Rtr. Anjali kukka</h3>
+                        <p>Public image chair</p>
+                    </div>
+                    <div class="member">
+                        <img src="https://i.postimg.cc/dQdQSz5m/IMG-20250722-WA0109-removebg-preview.png" alt="Aditya Singh Thakur">
+                        <h3>Rtr. Aditya Singh Thakur</h3>
+                        <p>Club service director</p>
+                    </div>
+                    <div class="member">
+                        <img src="https://i.postimg.cc/W4hTmKDZ/IMG-0845-removebg-preview.png" alt="Rushikesh Kounsalye">
+                        <h3>Rtr. Rushikesh Kounsalye</h3>
+                        <p>Foundation chair</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY -->
+        <section id="gallery" class="block">
+            <div class="wrap">
+                <header class="gallery-header">
+                    <h2>Our Gallery</h2>
+                    <p>Explore moments from our events, community service activities, and member experiences</p>
+                </header>
+                
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="events">Events</button>
+                    <button class="filter-btn" data-filter="community">Community Service</button>
+                    <button class="filter-btn" data-filter="members">Members</button>
+                    <button class="filter-btn" data-filter="awards">Awards</button>
+                </div>
+                
+                <div class="gallery-grid">
+                    <!-- Event 1 -->
+                    <div class="gallery-item" data-category="events">
+                        <img src="https://i.postimg.cc/GpSzpCBf/484191031-17860927974368374-9105986834701209549-n.jpg" alt="Tree Plantation Drive" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <button class="overlay-btn">View Details</button>
+                        </div>
+                        <div class="gallery-content">
+                            <h3 class="gallery-title">Tree Plantation Drive</h3>
+                            <p class="gallery-desc">Our members planted over 100 trees in the community park to promote environmental sustainability.</p>
+                            <div class="gallery-meta">
+                                <span class="gallery-category">Events</span>
+                                <div class="gallery-actions">
+                                    <button class="action-btn"><i class="far fa-heart"></i> 24</button>
+                                    <button class="action-btn"><i class="far fa-eye"></i> 156</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Event 2 -->
+                    <div class="gallery-item" data-category="community">
+                        <img src="https://i.postimg.cc/SRLL51zN/Whats-App-Image-2023-10-31-at-1-44-21-PM.avif" alt="Blood Donation Camp" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <button class="overlay-btn">View Details</button>
+                        </div>
+                        <div class="gallery-content">
+                            <h3 class="gallery-title">Blood Donation Camp</h3>
+                            <p class="gallery-desc">Annual blood donation drive in collaboration with local hospitals to support emergency medical needs.</p>
+                            <div class="gallery-meta">
+                                <span class="gallery-category">Community Service</span>
+                                <div class="gallery-actions">
+                                    <button class="action-btn"><i class="far fa-heart"></i> 42</button>
+                                    <button class="action-btn"><i class="far fa-eye"></i> 218</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Event 3 -->
+                    <div class="gallery-item" data-category="events">
+                        <img src="https://i.postimg.cc/RCtgKXhY/images.jpg" alt="Youth Leadership Workshop" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <button class="overlay-btn">View Details</button>
+                        </div>
+                        <div class="gallery-content">
+                            <h3 class="gallery-title">Youth Leadership Workshop</h3>
+                            <p class="gallery-desc">Empowering young leaders with skills in public speaking, team management, and community organizing.</p>
+                            <div class="gallery-meta">
+                                <span class="gallery-category">Events</span>
+                                <div class="gallery-actions">
+                                    <button class="action-btn"><i class="far fa-heart"></i> 38</button>
+                                    <button class="action-btn"><i class="far fa-eye"></i> 192</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Event 4 -->
+                    <div class="gallery-item" data-category="awards">
+                        <img src="https://i.postimg.cc/RVNS31bb/483488888-17860927989368374-5384044933942376753-n.jpg" alt="Annual Awards Night" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <button class="overlay-btn">View Details</button>
+                        </div>
+                        <div class="gallery-content">
+                            <h3 class="gallery-title">Annual Awards Night</h3>
+                            <p class="gallery-desc">Celebrating the outstanding contributions of our members to the community throughout the year.</p>
+                            <div class="gallery-meta">
+                                <span class="gallery-category">Awards</span>
+                                <div class="gallery-actions">
+                                    <button class="action-btn"><i class="far fa-heart"></i> 56</button>
+                                    <button class="action-btn"><i class="far fa-eye"></i> 274</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Event 5 -->
+                    <div class="gallery-item" data-category="members">
+                        <img src="https://i.postimg.cc/k4JVL6X3/521271037-17851688826496921-207019326502309510-n.webp" alt="New Member Orientation" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <button class="overlay-btn">View Details</button>
+                        </div>
+                        <div class="gallery-content">
+                            <h3 class="gallery-title">New Member Orientation</h3>
+                            <p class="gallery-desc">Welcoming our newest members to the Rotaract family and introducing them to our mission and values.</p>
+                            <div class="gallery-meta">
+                                <span class="gallery-category">Members</span>
+                                <div class="gallery-actions">
+                                    <button class="action-btn"><i class="far fa-heart"></i> 31</button>
+                                    <button class="action-btn"><i class="far fa-eye"></i> 167</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Event 6 -->
+                    <div class="gallery-item" data-category="community">
+                        <img src="https://i.postimg.cc/Z55P7cY4/planting-9001234-1280-1024x574.webp" alt="Community Cleanup" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <button class="overlay-btn">View Details</button>
+                        </div>
+                        <div class="gallery-content">
+                            <h3 class="gallery-title">Community Cleanup</h3>
+                            <p class="gallery-desc">Working together to clean up local neighborhoods and promote environmental awareness in our community.</p>
+                            <div class="gallery-meta">
+                                <span class="gallery-category">Community Service</span>
+                                <div class="gallery-actions">
+                                    <button class="action-btn"><i class="far fa-heart"></i> 29</button>
+                                    <button class="action-btn"><i class="far fa-eye"></i> 143</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ARTICLES -->
+        <section id="blogs" class="block">
+            <div class="wrap">
+                <h2 class="center">From our blogs.</h2>
+
+                <div class="blogs">
+                    <article class="blog-card">
+                        <div class="blog-date">05</div>
+                        <div class="blog-month">JULY 2025</div>
+                        <div class="blog-title">The Mirror Called Pehchaan</div>
+                        <a class="read-more" href="#">READ</a>
+                    </article>
+
+                    <article class="blog-card">
+                        <div class="blog-date">28</div>
+                        <div class="blog-month">JULY 2025</div>
+                        <div class="blog-title">Whispers of Change: Rayari</div>
+                        <a class="read-more" href="#">READ</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="wrap foot-inner">
+            <div>
+                <img src="https://i.postimg.cc/s1FV126g/Screenshot-2025-08-10-at-2-53-29-PM-removebg-preview.png" alt="Rotaract Club Logo">
+            </div>
+
+            <div class="contact-list">
+                <h4 class="footer-heading">Contact Us</h4>
+                <p>Official Address: 3rd Floor, Pratham Elite, Office No 303, Opp Civil Court Metro Station, Pune</p>
+                <p>Email: <a class="email-link" href="mailto:rotaract@adypu.edu.in">rotaract@adypu.edu.in</a></p>
+
+                <div class="social-row">
+                    <a class="social-pill" href="#" title="facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a class="social-pill" href="https://www.linkedin.com/company/racadypu/" target="_blank" rel="noopener noreferrer" title="linkedin"><i class="fab fa-linkedin-in"></i></a>
+                    <a class="social-pill" href="https://www.instagram.com/rotaract_adypg?igsh=ZXVyMXYzMW9iN3Vz" target="_blank" rel="noopener noreferrer" title="instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-meta">
+                <p class="muted">Rotaract District 3131</p>
+                <p class="muted">Developed by Aayan Parkar</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.3/dist/js/splide.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+
+        // Mobile navigation
+        document.addEventListener('DOMContentLoaded', function() {
+            const hamburger = document.querySelector('.hamburger');
+            const nav = document.querySelector('.nav');
+            
+            hamburger.addEventListener('click', function() {
+                this.classList.toggle('active');
+                nav.classList.toggle('active');
+            });
+            
+            // Close mobile nav when clicking on a link
+            document.querySelectorAll('.nav a').forEach(link => {
+                link.addEventListener('click', () => {
+                    hamburger.classList.remove('active');
+                    nav.classList.remove('active');
+                });
+            });
+            
+            // Initialize sliders
+            try {
+                new Splide('#events-splide', {
+                    type: 'loop',
+                    perPage: 2,
+                    gap: '18px',
+                    autoplay: true,
+                    breakpoints: { 900: { perPage: 1 } }
+                }).mount();
+            } catch(e) {
+                console.error('Splide events error:', e);
+            }
+            
+            // Gallery filtering
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    button.classList.add('active');
+                    
+                    const filterValue = button.getAttribute('data-filter');
+                    
+                    galleryItems.forEach(item => {
+                        if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                            item.style.display = 'block';
+                            setTimeout(() => {
+                                item.classList.add('visible');
+                            }, 50);
+                        } else {
+                            item.classList.remove('visible');
+                            setTimeout(() => {
+                                item.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                });
+            });
+            
+            // Add hover effect for gallery items
+            galleryItems.forEach(item => {
+                item.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-8px) rotate(1deg)';
+                    this.style.boxShadow = '0 12px 25px rgba(0, 0, 0, 0.15)';
+                });
+                
+                item.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) rotate(0)';
+                    this.style.boxShadow = '0 2px 6px rgba(0, 0, 0, 0.05)';
+                });
+            });
+
+            // Scroll animations for sections
+            const sections = document.querySelectorAll('section.block');
+            const footer = document.querySelector('.site-footer');
+            
+            function checkScroll() {
+                const scrollPosition = window.scrollY + window.innerHeight;
+                
+                sections.forEach(section => {
+                    const sectionPosition = section.offsetTop;
+                    if (scrollPosition > sectionPosition + 100) {
+                        section.classList.add('visible');
+                        
+                        // Animate cards in events section
+                        if (section.id === 'events') {
+                            const cards = section.querySelectorAll('.card');
+                            cards.forEach((card, index) => {
+                                setTimeout(() => {
+                                    card.classList.add('visible');
+                                }, index * 200);
+                            });
+                        }
+                        
+                        // Animate members in board section
+                        if (section.id === 'bod') {
+                            const members = section.querySelectorAll('.member');
+                            members.forEach((member, index) => {
+                                setTimeout(() => {
+                                    member.classList.add('visible');
+                                }, index * 150);
+                            });
+                        }
+                        
+                        // Animate gallery items
+                        if (section.id === 'gallery') {
+                            const galleryItems = section.querySelectorAll('.gallery-item');
+                            galleryItems.forEach((item, index) => {
+                                setTimeout(() => {
+                                    item.classList.add('visible');
+                                }, index * 100);
+                            });
+                        }
+                        
+                        // Animate blog cards
+                        if (section.id === 'blogs') {
+                            const blogCards = section.querySelectorAll('.blog-card');
+                            blogCards.forEach((card, index) => {
+                                setTimeout(() => {
+                                    card.classList.add('visible');
+                                }, index * 300);
+                            });
+                        }
+                    }
+                });
+                
+                // Animate footer
+                if (scrollPosition > footer.offsetTop + 100) {
+                    footer.classList.add('visible');
+                }
+            }
+            
+            // Scroll event for navbar
+            window.addEventListener('scroll', function() {
+                const topbar = document.querySelector('.topbar');
+                if (window.scrollY > 50) {
+                    topbar.classList.add('scrolled');
+                } else {
+                    topbar.classList.remove('scrolled');
+                }
+                
+                checkScroll();
+            });
+            
+            // Initial check on page load
+            checkScroll();
+        });
+    </script>
+</body>
+</html>

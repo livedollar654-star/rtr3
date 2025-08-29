@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Rotaract Club</title>
+    <link rel="stylesheet" href="members.css" />
+</head>
+<body class="auth-page">
+    <main>
+        <div class="form-container">
+            <h2>Join Our Club</h2>
+            <form onsubmit="registerUser(event)">
+                <input type="text" id="firstName" placeholder="First Name" required />
+                <input type="text" id="lastName" placeholder="Last Name" required />
+                <input type="tel" id="phone" placeholder="Phone Number" required pattern="[0-9]{10}" />
+                <input type="text" id="urn" placeholder="URN" required />
+                <input type="email" id="email" placeholder="Email" required />
+                <div class="password-container">
+                    <input type="password" id="password" placeholder="Password (min. 6 characters)" required />
+                </div>
+                <button type="submit">Register</button>
+            </form>
+            <button class="google-login-btn" type="button" onclick="loginWithGoogle()">
+                <img src="https://i.postimg.cc/R061xZp2/Whats-App-Image-2025-07-27-at-00-54-03.jpg" alt="Google logo" class="google-logo" />
+                Sign up with Google
+            </button>
+            <p id="successMessage">✅ Registration successful! Redirecting...</p>
+            <p style="margin-top: 15px;">
+                Already have an account? <a href="login.html">Login here</a>
+            </p>
+            <p id="error"></p>
+        </div>
+    </main>
+    <script type="module" src="auth.js"></script>
+</body>
+</html>
